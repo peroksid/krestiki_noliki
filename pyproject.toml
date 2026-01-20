@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.scripts]
-krestiki-noliki = "krestiki_noliki:main"
+krestiki-noliki = "krestiki_noliki.main:main"
 
 [build-system]
 requires = ["uv_build>=0.9.7,<0.10.0"]
