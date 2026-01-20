@@ -7,7 +7,9 @@ authors = [
     { name = "Alexander Pugachev", email = "alexander.pugachev@gmail.com" }
 ]
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "fastapi[standard]>=0.128.0",
+]
 
 [project.scripts]
 krestiki-noliki = "krestiki_noliki:main"
@@ -15,3 +17,10 @@ krestiki-noliki = "krestiki_noliki:main"
 [build-system]
 requires = ["uv_build>=0.9.7,<0.10.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.0.2",
+    "time-machine>=3.2.0",
+]
